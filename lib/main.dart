@@ -71,11 +71,11 @@ class MyHomePageState extends State<MyHomePage> {
       if (Platform.isAndroid) {
         await _facesdkPlugin
             .setActivation(
-                "MrcrxZGiKqCXxgxxfII6zpuyzyy3BIIDcqzW5Cg8JG1bOMVN8kHU6eAvLyceYzDKgYkqAtpa4T31"
-                "rL9Q5HUwetgrZdusUmMYdy1UBkZFbD3NnYV7OESjksh9kPzUfN5QsL2I0w9+55AYkYqIVU5qojxt"
-                "TT9I7ocl4qKRUb4fecnXhuzJOcn8eZBfgoCa5bflfmNfFD4wpyltThTXbSp1W1d0lu00/1Wg6A6M"
-                "kQsmG5c42QVHLYoRkkRQlRhuGoyX8WhYb69ph+z3kOaAQOg69LJsVt2jGFLIrEszR9A6tgLS1irC"
-                "QcbaCZl4UItx3abeFGCimElzHeMX/KG3xLpiNg==")
+                "tEJ3nVGYlcyxLd9apFxeQDZ35drFrXxXhLoUm5aJ/2rGIUsTPerI97KQyaArZzYraLkEjpa+Z/s3"
+                "RXuPPfm9HhHnz9NwwsBtceyv6ZlH2klss4mxeF3v1TKWL3DzJgA4emQ7SrCMcYWCbcW9DcYZXv4Q"
+                "tl/j7lKVg7GyD3uJsU/gZhgMn88V8pA4p+FFEMj7c9KWyDkEXIfxW8irs9yEDFOqywR9ILEFP3BO"
+                "s27vAeT6600164V6Jl4/ic04dRN/zNyQle48Go2gWSL8DYFOE2pH5IhakLg2/ZNqD+gPYPXudPl4"
+                "lV/6kd8r/6rIuGbcNzZPHwIFRjYd3R2VFoszyg==")
             .then((value) => facepluginState = value ?? -1);
       } else {
         await _facesdkPlugin
